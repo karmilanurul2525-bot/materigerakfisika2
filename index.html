@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fisika SMA - Materi Gerak Lengkap</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin: 0; background: #f4f6f8; line-height: 1.7;}
+    header {background: #0d47a1; color: white; padding: 25px; text-align: center;}
+    nav {background: #1976d2; padding: 12px; text-align: center; position: sticky; top: 0;}
+    nav a {color: white; margin: 0 12px; text-decoration: none; font-weight: bold;}
+    section {padding: 25px; margin: 18px; background: white; border-radius: 10px;}
+    h2 {color: #0d47a1;}
+    h3 {color: #1565c0;}
+    .box {background: #e3f2fd; padding: 15px; border-left: 6px solid #1976d2; margin: 15px 0;}
+    canvas {border: 1px solid #999; display: block; margin: 15px auto; background: #fafafa;}
+    footer {background: #0d47a1; color: white; text-align: center; padding: 12px;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Website Pembelajaran Fisika</h1>
+  <p>Materi Gerak Lengkap (SMA)</p>
+</header>
+
+<nav>
+  <a href="#pengantar">Pengantar</a>
+  <a href="#konsep">Konsep Gerak</a>
+  <a href="#glbglbb">GLB & GLBB</a>
+  <a href="#duaD">Gerak 2 Dimensi</a>
+  <a href="#melingkar">Gerak Melingkar</a>
+</nav>
+
+<section id="pengantar">
+  <h2>Pengantar / Apersepsi</h2>
+  <p>Dalam kehidupan sehari-hari, kita selalu berhadapan dengan peristiwa gerak. Kendaraan yang melaju di jalan raya, buah yang jatuh dari pohon, bola yang ditendang ke udara, hingga jarum jam yang berputar merupakan contoh nyata dari gerak.</p>
+  <p>Melalui pembelajaran materi gerak, peserta didik diharapkan mampu memahami bagaimana posisi benda berubah terhadap waktu, serta mampu menganalisis fenomena alam menggunakan konsep dan persamaan fisika.</p>
+</section>
+
+<section id="konsep">
+  <h2>1. Konsep Gerak</h2>
+  <p><b>Gerak</b> adalah perubahan kedudukan atau posisi suatu benda terhadap titik acuan tertentu dalam selang waktu tertentu. Suatu benda dikatakan bergerak jika posisinya berubah terhadap acuan.</p>
+  <div class="box">
+    <p><b>Besaran-besaran dalam Gerak:</b></p>
+    <ul>
+      <li><b>Jarak</b>: panjang lintasan yang ditempuh benda.</li>
+      <li><b>Perpindahan</b>: perubahan posisi dari titik awal ke titik akhir.</li>
+      <li><b>Kelajuan</b>: jarak tempuh tiap satuan waktu.</li>
+      <li><b>Kecepatan</b>: perpindahan tiap satuan waktu yang memperhatikan arah.</li>
+      <li><b>Percepatan</b>: perubahan kecepatan tiap satuan waktu.</li>
+    </ul>
+  </div>
+  <p><b>Contoh Soal:</b> Seorang siswa berjalan dari rumah ke sekolah sejauh 300 m dalam waktu 5 menit. Tentukan kelajuannya.</p>
+  <p><b>Penyelesaian:</b> v = s/t = 300/300 = 1 m/s</p>
+  <canvas id="animasi1" width="400" height="150"></canvas>
+  <p style="text-align:center;">Animasi Konsep Gerak (perubahan posisi)</p>
+</section>
+
+<section id="glbglbb">
+  <h2>2. Gerak Lurus (GLB & GLBB)</h2>
+  <h3>a. Gerak Lurus Beraturan (GLB)</h3>
+  <p>GLB adalah gerak benda pada lintasan lurus dengan kecepatan tetap dan percepatan nol.</p>
+  <div class="box">
+    <p><b>Rumus GLB:</b></p>
+    <p>v = s / t</p>
+    <p>s = v × t</p>
+  </div>
+  <p><b>Contoh Soal:</b> Sebuah sepeda bergerak dengan kecepatan 10 m/s selama 20 s. Tentukan jarak tempuhnya.</p>
+  <p><b>Jawab:</b> s = 10 × 20 = 200 m</p>
+  <canvas id="animasi2" width="400" height="150"></canvas>
+  <p style="text-align:center;">Animasi Gerak Lurus Beraturan</p>
+
+  <h3>b. Gerak Lurus Berubah Beraturan (GLBB)</h3>
+  <p>GLBB adalah gerak lurus dengan percepatan tetap, sehingga kecepatan benda berubah setiap waktu.</p>
+  <div class="box">
+    <p><b>Rumus GLBB:</b></p>
+    <p>v = v₀ + a t</p>
+    <p>s = v₀t + ½ a t²</p>
+  </div>
+  <p><b>Contoh Soal:</b> Benda mula-mula diam lalu dipercepat 3 m/s² selama 5 s. Tentukan jarak yang ditempuh.</p>
+  <p><b>Jawab:</b> s = ½ × 3 × 5² = 37,5 m</p>
+</section>
+
+<section id="duaD">
+  <h2>3. Gerak Dua Dimensi</h2>
+  <p>Gerak dua dimensi adalah gerak benda yang lintasannya berada pada bidang datar, misalnya gerak parabola.</p>
+  <div class="box">
+    <p><b>Ciri-ciri Gerak Dua Dimensi:</b></p>
+    <ul>
+      <li>Memiliki komponen horizontal dan vertikal</li>
+      <li>Lintasan berbentuk parabola</li>
+      <li>Banyak terjadi pada lemparan atau tembakan</li>
+    </ul>
+  </div>
+  <p><b>Contoh:</b> Bola yang ditendang membentuk lintasan melengkung.</p>
+  <canvas id="animasi3" width="400" height="200"></canvas>
+  <p style="text-align:center;">Animasi Gerak Parabola</p>
+</section>
+
+<section id="melingkar">
+  <h2>4. Gerak Melingkar</h2>
+  <p>Gerak melingkar adalah gerak benda dengan lintasan berupa lingkaran. Walaupun kelajuannya tetap, arah kecepatannya selalu berubah.</p>
+  <div class="box">
+    <p><b>Rumus Gerak Melingkar:</b></p>
+    <p>v = ω r</p>
+    <p>aₛ = v² / r</p>
+  </div>
+  <p><b>Contoh:</b> Gerak kipas angin, roda sepeda, dan jarum jam.</p>
+  <canvas id="animasi4" width="200" height="200"></canvas>
+  <p style="text-align:center;">Animasi Gerak Melingkar</p>
+</section>
+
+<footer>
+  <p>© 2026 Website Pembelajaran Fisika - Materi Gerak</p>
+</footer>
+
+<script>
+  // Animasi Konsep Gerak
+  const a1 = document.getElementById('animasi1').getContext('2d'); let x1 = 10;
+  function gerak1(){a1.clearRect(0,0,400,150);a1.beginPath();a1.arc(x1,75,8,0,Math.PI*2);a1.fill();x1+=1;if(x1>400)x1=0;requestAnimationFrame(gerak1);} gerak1();
+
+  // Animasi GLB
+  const a2 = document.getElementById('animasi2').getContext('2d'); let x2 = 10;
+  function gerak2(){a2.clearRect(0,0,400,150);a2.fillRect(x2,70,20,20);x2+=2;if(x2>400)x2=0;requestAnimationFrame(gerak2);} gerak2();
+
+  // Animasi Parabola
+  const a3 = document.getElementById('animasi3').getContext('2d'); let t=0;
+  function gerak3(){a3.clearRect(0,0,400,200);let x=20+t*4;let y=180-(t*6-0.5*0.5*t*t);a3.beginPath();a3.arc(x,y,8,0,Math.PI*2);a3.fill();t+=0.5;if(x>400){t=0;}requestAnimationFrame(gerak3);} gerak3();
+
+  // Animasi Melingkar
+  const a4 = document.getElementById('animasi4').getContext('2d'); let ang=0;
+  function gerak4(){a4.clearRect(0,0,200,200);let cx=100,cy=100,r=60;let x=cx+r*Math.cos(ang);let y=cy+r*Math.sin(ang);a4.beginPath();a4.arc(x,y,8,0,Math.PI*2);a4.fill();ang+=0.05;requestAnimationFrame(gerak4);} gerak4();
+</script>
+
+</body>
+</html>
